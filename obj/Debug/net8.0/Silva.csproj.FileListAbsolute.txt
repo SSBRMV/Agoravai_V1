@@ -129,3 +129,4 @@ C:\Users\Fernanda Madlener\OneDrive\Documentos\Agoravai_V1\Silva\obj\Debug\net8.
 C:\Users\Fernanda Madlener\OneDrive\Documentos\Agoravai_V1\Silva\obj\Debug\net8.0\Silva.pdb
 C:\Users\Fernanda Madlener\OneDrive\Documentos\Agoravai_V1\Silva\obj\Debug\net8.0\Silva.genruntimeconfig.cache
 C:\Users\Fernanda Madlener\OneDrive\Documentos\Agoravai_V1\Silva\obj\Debug\net8.0\ref\Silva.dll
+C:\Users\Fernanda Madlener\OneDrive\Documentos\Agoravai_V1\Silva\obj\Debug\net8.0\Silva.sourcelink.json
