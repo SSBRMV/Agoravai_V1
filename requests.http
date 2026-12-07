@@ -9,3 +9,12 @@ Content-Type: application/json
 
 ### listar de novo
 GET http://localhost:5170/api/folha/listar
+
+### buscar
+GET http://localhost:5170/api/folha/buscar/123.456.789-00/10/2025
+
+### total líquido
+GET http://localhost:5170/api/folha/total-liquido
+
+### remover
+DELETE http://localhost:5170/api/folha/remover/123.456.789-00/10/2025

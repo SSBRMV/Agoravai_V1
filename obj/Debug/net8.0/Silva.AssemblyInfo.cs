@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Silva")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+790d31f29c4e616d93b3c6a3202d8b21ec0f1d69")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d6fb3d3d62d8e8cf87c041ba494636813dd9e19f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Silva")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Silva")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
